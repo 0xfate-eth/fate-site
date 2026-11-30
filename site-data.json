@@ -2063,6 +2063,7 @@
       },
       "sections": [],
       "book_ids": [
+        "book-balaji",
         "book-changing-world-order",
         "book-wealth-nations",
         "book-layered-money",
@@ -4020,6 +4021,127 @@
         "zh": "daily-memory-flow-zh-mobile.svg",
         "en": "daily-memory-flow-en-mobile.svg"
       }
+    },
+    {
+      "id": "book-balaji",
+      "kicker": {
+        "en": "READING / BOOK NOTES",
+        "zh": "READING / 讀書筆記"
+      },
+      "title": {
+        "en": "The Anthology of Balaji: A Guide to Technology, Truth, and Building the Future",
+        "zh": "《巴拉吉預言》"
+      },
+      "lede": {
+        "en": "Eric Jorgenson · My rating: 9 / 10",
+        "zh": "埃里克・喬根森 · 我的評分：9 / 10"
+      },
+      "author": {
+        "en": "Eric Jorgenson",
+        "zh": "埃里克・喬根森"
+      },
+      "rating": "9",
+      "cover": "balaji-cover.jpg",
+      "book_intro": {
+        "en": "Eric Jorgenson collects Balaji’s ideas on technology, truth, and building the future. A guide to creating value, finding new frontiers, and thinking independently.",
+        "zh": "埃里克・喬根森整理巴拉吉關於技術、真相與構建未來的思考。從創造價值、尋找新邊疆，到獨立判斷和創業實踐，串起一套理解科技變革的思想。"
+      },
+      "sections": [
+        {
+          "title": {
+            "en": "About the book",
+            "zh": "關於這本書"
+          },
+          "paragraphs": [
+            {
+              "en": "Eric Jorgenson collects Balaji Srinivasan’s ideas from podcasts, essays, and posts. The book follows three themes: technology, truth, and building the future.",
+              "zh": "《納瓦爾寶典》作者埃里克・喬根森，將巴拉吉在播客、文章和社交平台上的思考整理成書。全書沿著技術、真相與構建未來三條主線展開。"
+            },
+            {
+              "en": "Technology creates value by reducing scarcity. Balaji connects software, crypto, automation, and longer lives with changes in markets and social organization.",
+              "zh": "技術如何創造價值，是第一條主線。巴拉吉把軟體、加密技術、自動化和延長壽命連在一起，討論技術如何減少稀缺、改變市場，以及重新組織社會。"
+            },
+            {
+              "en": "The second theme is independent judgment. Balaji examines popularity, media incentives, and verifiable evidence as different ways of deciding what to believe.",
+              "zh": "第二條主線是真相：受歡迎的說法與真實有什麼不同？媒體的利益如何影響敘事？他試著從科學、數據與可驗證的記錄中，尋找獨立判斷的依據。"
+            },
+            {
+              "en": "The final part turns ideas into action: finding frontiers, starting companies, hiring, and learning. The question is how to create new possibilities rather than compete over existing resources.",
+              "zh": "最後一部分把思想落到行動，談尋找邊疆、創立公司、選人用人和持續學習。貫穿這些主題的問題是：如何開闢新的可能、創造新的價值，而不只是爭奪已有的資源。"
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Why it matters to me",
+            "zh": "我的評價與想法"
+          },
+          "paragraphs": [
+            {
+              "en": "I first encountered Balaji through a16z, Coinbase, and his million-dollar Bitcoin wager. Calling him simply a crypto evangelist misses the breadth of his thinking.",
+              "zh": "我最初因為 a16z、Coinbase，以及比特幣百萬美元的賭注認識巴拉吉。但只給他貼上「幣圈布道者」的標籤，未免太狹隘了。"
+            },
+            {
+              "en": "This book helped me understand why disruptive innovations such as crypto and AI emerge in the West. Capitalism needs new frontiers to create value and markets, rather than turn everything into a zero-sum contest.",
+              "zh": "這本書讓我真正理解，為什麼加密、AI 這類破壞式創新會在西方發生：資本主義的一個內在動力，就是不斷開拓新邊疆，創造新的價值與市場，讓一切不至於變成零和遊戲。"
+            },
+            {
+              "en": "The same logic runs from maritime exploration to Elon Musk’s plans for Mars. Balaji’s framework helps me think about emerging technologies beyond crypto, including AI today.",
+              "zh": "從大航海時代到馬斯克的火星計畫，道理相通。巴拉吉的思維方式，對理解任何類似加密的新事物都有借鑑意義，現在也許就是 AI。"
+            },
+            {
+              "en": "His writing is sharp, direct, and exceptionally dense with ideas. The book is short, but passage after passage invites further thought.",
+              "zh": "他的表達犀利，直入本質。這本書篇幅不多，金句密度卻極高，無數段落都能激發大量思考。"
+            },
+            {
+              "en": "What matters most is the coherent worldview behind his conviction. It goes beyond prices, decentralization, and consensus. For me, this is a book about the logic and future of capitalism and technology.",
+              "zh": "更重要的是，它讓我看懂他對加密的信仰從何而來：不是價格，也不只是去中心化和共識，而是一套完整的思想體系。這套體系超出了加密，解釋的是資本主義與科技的邏輯和未來。"
+            }
+          ]
+        }
+      ],
+      "book_quotes": [
+        {
+          "original": "技术价值论意味着，本质上技术才是价值创造的主要来源",
+          "translation": "The theory of technological value holds that technology is fundamentally the main source of value creation.",
+          "source": {
+            "en": "The Anthology of Balaji · Technology and value creation",
+            "zh": "《巴拉吉預言》 · 技術價值論"
+          }
+        },
+        {
+          "original": "没有边疆，一切都将变成零和博弈",
+          "translation": "Without a frontier, everything becomes a zero-sum game.",
+          "source": {
+            "en": "The Anthology of Balaji · Wealth and frontiers",
+            "zh": "《巴拉吉預言》 · 財富、資本主義與邊疆"
+          }
+        },
+        {
+          "original": "过于谨小慎微的行为会导致系统性风险。当人们停止冒险并陷入僵化的系统，系统性风险就会显现",
+          "translation": "Excessive caution can create systemic risk. When people stop taking risks and become trapped in rigid systems, systemic risk emerges.",
+          "source": {
+            "en": "The Anthology of Balaji · Technology and risk",
+            "zh": "《巴拉吉預言》 · 技術價值論與技術哲學"
+          }
+        },
+        {
+          "original": "区分社会共识和真相非常重要，因为它们是不一样的。我们常常基于社会共识来判断某事是否为真。",
+          "translation": "Distinguishing social consensus from truth is essential: they are not the same. We often judge truth by social consensus.",
+          "source": {
+            "en": "The Anthology of Balaji · Truth and consensus",
+            "zh": "《巴拉吉預言》 · 真相、科學與政治"
+          }
+        },
+        {
+          "original": "不要用言语争论，去根据许多人无法参透的真相来构建产品。他人的不理解就是你的立命之本",
+          "translation": "Do not argue with words; build products around truths many people cannot see. Their lack of understanding is your advantage.",
+          "source": {
+            "en": "The Anthology of Balaji · Building on insight",
+            "zh": "《巴拉吉預言》 · 財富、資本主義與邊疆"
+          }
+        }
+      ]
     }
   ],
   "ui": {
