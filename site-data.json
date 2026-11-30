@@ -19,9 +19,9 @@
       },
       "sections": [],
       "case_ids": [
-        "case-continuity",
-        "case-reflection",
-        "case-hub"
+        "case-knowledge-operations",
+        "case-daily-memory",
+        "case-continuity"
       ],
       "thought_ids": [
         "thought-growth",
@@ -91,22 +91,23 @@
         "zh": "AI 具體幫我們做了什麼。"
       },
       "lede": {
-        "zh": "從部門管理、調研到工作復盤，十一個案例介紹我們怎樣把 AI 用進實際工作。",
-        "en": "Eleven cases explore how we use AI in departmental management, research, and reflection on our work."
+        "zh": "從個人記錄、部門管理到研究與復盤，看看我怎樣把 AI 用進日常生活和實際工作。",
+        "en": "From personal records to management, research, and reflection, explore how I use AI in everyday life and work."
       },
       "sections": [],
       "case_ids": [
-        "case-continuity",
-        "case-partners",
-        "case-research",
-        "case-presentations",
-        "case-sentiment",
-        "case-finance",
-        "case-support",
-        "case-standards",
-        "case-hub",
+        "case-daily-memory",
+        "case-reflection",
         "case-knowledge-operations",
-        "case-reflection"
+        "case-hub",
+        "case-standards",
+        "case-support",
+        "case-finance",
+        "case-sentiment",
+        "case-presentations",
+        "case-research",
+        "case-partners",
+        "case-continuity"
       ],
       "knowledge": [
         {
@@ -1595,6 +1596,17 @@
       },
       "sections": [],
       "timeline": [
+        {
+          "date": "2026-11-30",
+          "title": {
+            "zh": "跑通每日語音到個人記錄的處理流程",
+            "en": "Established a workflow from daily audio to personal records"
+          },
+          "text": {
+            "zh": "完成首日錄音的本地雙模型識別與融合，形成逐字稿、全天內容提煉和每日簡報。將場景整理、背景確認和知識更新方法固定為每日流程，持續積累個人上下文。",
+            "en": "Processed the first day's audio with two local models, producing transcripts, detailed notes, and a brief. Defined recurring methods for scene organization, background confirmation, and knowledge updates."
+          }
+        },
         {
           "date": "2026-11-24",
           "title": {
@@ -3742,6 +3754,7 @@
         "en": "Six fictional roles compared by working habits, collaboration styles, strengths, and areas for improvement"
       },
       "related_ids": [
+        "case-daily-memory",
         "case-standards",
         "case-knowledge-operations",
         "thought-boundaries"
@@ -3879,6 +3892,134 @@
         "zh": "瑞・達利歐"
       },
       "rating": "8.5"
+    },
+    {
+      "id": "case-daily-memory",
+      "case_number": 12,
+      "kicker": {
+        "zh": "案例 12 / 個人記憶",
+        "en": "CASE 12 / PERSONAL MEMORY"
+      },
+      "title": {
+        "zh": "把自己進一步結構化。",
+        "en": "Structuring more of my life."
+      },
+      "lede": {
+        "zh": "把經歷、思考與選擇連成可以回顧、關聯和接續的個人材料。讓 AI 逐步理解我，也讓我更清楚地看見自己。",
+        "en": "Connect experiences, ideas, and decisions into a personal record I can revisit and build upon. Help AI understand my context while gaining a clearer view of myself."
+      },
+      "image": "daily-memory-flow-en.svg",
+      "images": {
+        "zh": "daily-memory-flow-zh.svg",
+        "en": "daily-memory-flow-en.svg"
+      },
+      "image_alt": {
+        "zh": "工作流程圖：日常語音經轉寫、整理與關聯，形成逐字稿、全天內容提煉和每日簡報，連接經歷、思考與進展。",
+        "en": "Workflow illustration: everyday audio becomes transcripts, detailed daily notes, and briefs, connecting experiences, ideas, and progress."
+      },
+      "sections": [
+        {
+          "title": {
+            "zh": "讓 AI 理解我的來龍去脈",
+            "en": "Help AI understand how I got here"
+          },
+          "paragraphs": [
+            {
+              "zh": "文檔留下成果，日常談話則留下想法怎樣形成、為什麼作出某個選擇，以及事情推進時的考量。把這些材料連起來，AI 就能帶著更完整的背景，理解眼前的問題。",
+              "en": "Documents preserve outcomes. Everyday conversations also capture how ideas developed, why I made choices, and what shaped the work. Connecting these records gives AI richer context for the question in front of us."
+            },
+            {
+              "zh": "把自己的經歷、關注、習慣和正在做的事，整理成可關聯的個人材料。每次討論一個問題時，都可以從積累的理解出發，少一些重複解釋，更快進入真正需要判斷的部分。",
+              "en": "Connecting my experiences, interests, habits, and ongoing work creates reusable personal context. Conversations can draw on that understanding, with less repeated explanation and more attention to decisions."
+            }
+          ]
+        },
+        {
+          "title": {
+            "zh": "讓經歷有跡可循",
+            "en": "Make experiences easier to revisit"
+          },
+          "paragraphs": [
+            {
+              "zh": "按場景保留重要人物、地點和事件，讓分散記錄連成能夠回想的一天。重新打開時，可以順著事情發生的過程找回當時的背景，逐步形成自己的生活記錄。",
+              "en": "Organizing people, places, and events by scene connects scattered records into a day I can revisit. Following what happened helps me recover the context and build a personal history."
+            }
+          ]
+        },
+        {
+          "title": {
+            "zh": "看見自己的思考如何變化",
+            "en": "See how my thinking develops"
+          },
+          "paragraphs": [
+            {
+              "zh": "很多想法第一次出現時，只是談話中的幾句話。把值得保留的觀點、當時的語境和推理留下來，就能在以後繼續展開，而不必依靠模糊的印象重新開始。",
+              "en": "Many ideas first appear as a few sentences in conversation. Preserving their context and reasoning gives me something concrete to develop later."
+            },
+            {
+              "zh": "隨著記錄積累，我希望能回看自己反覆關注什麼、哪些想法發生了變化，以及哪些問題一直沒有想完。這些線索也能幫助 AI 提供更貼近我的問題與思考方向。",
+              "en": "As the record grows, I want to revisit recurring interests, changing views, and questions I have left open. These patterns can also help AI raise more relevant questions and directions."
+            }
+          ]
+        },
+        {
+          "title": {
+            "zh": "讓事情能接著往前走",
+            "en": "Give ongoing work a place to continue"
+          },
+          "paragraphs": [
+            {
+              "zh": "一次討論裡，往往同時出現新進展、取捨的理由和沒有收尾的問題。把它們連回相關事項，下次回來時，就能沿著原有的背景繼續想、繼續做。",
+              "en": "A discussion often contains progress, reasons behind decisions, and unfinished questions. Connecting them with the relevant work gives the next conversation a useful starting point."
+            },
+            {
+              "zh": "對同一件事，來自不同場合的記錄可以相互補充。把它們按事件和問題關聯，有助於補足背景，也更容易找回值得繼續的線索。",
+              "en": "Records from different situations can complement each other. Connecting them around events and questions adds context and makes useful threads easier to recover."
+            }
+          ]
+        },
+        {
+          "title": {
+            "zh": "用分層記錄，降低長期積累的負擔",
+            "en": "Make continued recording easier to sustain"
+          },
+          "paragraphs": [
+            {
+              "zh": "日常語音轉為文字，再結合語境整理。AI 承擔反覆的整理與對照，我把注意力放在影響理解的背景、判斷和內容取捨上。",
+              "en": "Everyday audio becomes text organized with context. AI handles repeated organization and comparison, while I focus on background, judgment, and what matters."
+            },
+            {
+              "zh": "逐字稿保留完整內容，全天提煉整理關鍵討論、理由與未決，每日簡報幫我迅速回想重點和經歷。連續的會議或聊天合併為同一場景，重要長談充分展開，簡單事件簡短記下。",
+              "en": "The transcript preserves full content, detailed notes organize discussions and open questions, and the brief helps me recall the day. Continuous conversations form coherent scenes. Important discussions receive more space, while simple events stay short."
+            }
+          ]
+        },
+        {
+          "title": {
+            "zh": "每次確認，都讓這份理解更完整",
+            "en": "Let each clarification deepen the shared context"
+          },
+          "paragraphs": [
+            {
+              "zh": "人物背景、標準名稱和整理偏好，確認後持續積累，在相同語境中復用。我的投入，是定義什麼值得留下、比較成果，並把有效的做法固定下來；少量關鍵確認，逐步換來更準確的理解。",
+              "en": "Confirmed background, terminology, and preferences accumulate for reuse in similar contexts. I define what matters, compare results, and preserve effective methods. A few focused clarifications can gradually improve interpretation."
+            },
+            {
+              "zh": "把整理規則、確認過的背景和成果保存在自己的知識庫裡，這份理解就能持續使用。換一個 AI 工具，也能沿用既有背景與方法，讓長期積累跟著自己走。",
+              "en": "Keeping methods, confirmed context, and results in my own knowledge base makes that understanding reusable. Another AI tool can continue from the same background and methods, keeping accumulated knowledge with me."
+            }
+          ]
+        }
+      ],
+      "related_ids": [
+        "case-reflection",
+        "case-knowledge-operations",
+        "case-standards"
+      ],
+      "mobile_images": {
+        "zh": "daily-memory-flow-zh-mobile.svg",
+        "en": "daily-memory-flow-en-mobile.svg"
+      }
     }
   ],
   "ui": {
