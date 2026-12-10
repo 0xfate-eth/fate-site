@@ -2063,6 +2063,7 @@
       },
       "sections": [],
       "book_ids": [
+        "book-big-debt-crises",
         "book-balaji",
         "book-changing-world-order",
         "book-wealth-nations",
@@ -4142,6 +4143,115 @@
           }
         }
       ]
+    },
+    {
+      "id": "book-big-debt-crises",
+      "kicker": {
+        "en": "READING / BOOK NOTES",
+        "zh": "READING / 讀書筆記"
+      },
+      "title": {
+        "en": "Principles for Navigating Big Debt Crises",
+        "zh": "《債務危機：我的應對原則》"
+      },
+      "lede": {
+        "en": "Ray Dalio · My rating: 9 / 10",
+        "zh": "瑞・達利歐 · 我的評分：9 / 10"
+      },
+      "cover": "big-debt-crises-cover.jpg",
+      "book_intro": {
+        "en": "Dalio explains how debt crises form, intensify, and can be resolved. Three detailed historical cases connect the framework with decisions made as events unfolded.",
+        "zh": "達利歐解釋債務危機如何形成、惡化，以及如何應對。三個詳盡的歷史案例，把抽象機制與危機中的實際判斷連在一起。"
+      },
+      "sections": [
+        {
+          "title": {
+            "en": "About the book",
+            "zh": "關於這本書"
+          },
+          "paragraphs": [
+            {
+              "en": "Dalio explains how borrowing fuels growth, how debt builds up, and why repayment pressures can trigger a crisis. He distinguishes deflationary and inflationary debt crises and examines the policies used to manage them.",
+              "zh": "達利歐從投資者的視角，解釋借款如何推動增長、債務如何累積，以及償債壓力為何會引發危機。書中區分通縮性與通脹性債務危機，並分析不同應對措施的作用。"
+            },
+            {
+              "en": "The book first introduces a framework for understanding debt cycles. Detailed cases then trace Germany after World War I, America’s Great Depression, and the 2008 financial crisis. They connect economic mechanisms with events, market reactions, and policy decisions.",
+              "zh": "全書先建立理解債務週期的框架，再詳細還原一戰後的德國、美國大蕭條與2008年金融危機，把經濟機制與事件演變、市場反應及政策選擇連在一起。"
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Why it matters to me",
+            "zh": "我的評價與想法"
+          },
+          "paragraphs": [
+            {
+              "en": "This is the clearest book on debt crises I have read. Over the past year or two, I read several books about the Federal Reserve and economic crises. This was the first that made the whole process clear to me. Dalio writes as an investor responsible for decisions involving real money. That perspective makes his analysis particularly thorough and easier for me to understand.",
+              "zh": "這是我讀過把債務危機講得最清楚的一本書。過去一兩年，我看過不少關於美聯儲和經濟危機的書，直到這一本，才真正把債務危機的來龍去脈弄明白。達利歐從投資者的角度出發，要為真金白銀的決策負責。這種視角讓他的分析格外透徹，也讓我更容易理解。"
+            },
+            {
+              "en": "The most useful distinction is between ordinary recessions and depressions driven by debt deleveraging. In a deflationary crisis, debt contraction feeds on itself, and austerity alone can make matters worse. Once rate cuts reach their limit, timely, forceful reflation becomes necessary, alongside debt restructuring and other measures. Quantitative easing is one such tool. This improves my framework for judgment and will influence my important decisions.",
+              "zh": "最有啟發的是，書中區分了普通經濟衰退與債務去槓桿引發的蕭條。面對債務收縮不斷自我強化的通縮性危機，單靠緊縮會讓問題更嚴重；當降息空間耗盡，就需要量化寬鬆等及時、有力的再膨脹措施，配合債務重組等辦法。這完善了我的判斷方法，也會影響我的關鍵決策。"
+            },
+            {
+              "en": "The book describes Germany after World War I, America in the 1930s, and the 2008 financial crisis in considerable detail. I knew these events, but had never clearly understood how they unfolded. Reading them, I imagine being an ordinary person at the time. Would I recognize what was happening and judge it in time? Probably not. A crisis that seems obvious afterward can feel like another manageable decline or rebound while you are living through it. People can slide deeper into trouble one step at a time.",
+              "zh": "書中用大量篇幅，把一戰後的德國、1930年代的美國和2008年金融危機的演變過程講得非常細。以前我知道這些事件，卻不清楚它們如何一步步發生。讀這些案例時，我會把自己放回當時，問：如果我是一個普通人，能看清正在發生什麼、及時做出判斷嗎？大概率不會。回頭看很明顯的危機，身處其中時可能只是一次次看似還能應付的下跌和反彈，人就這樣一步步滑向深處。"
+            },
+            {
+              "en": "After reading this book, many concepts I had long wanted to understand suddenly became clear. In a similar crisis, I hope to make faster, more accurate judgments. Even if I still cannot, I should see things more clearly than before. The book improves my thinking and helps me keep my composure. It deserves nine out of ten.",
+              "zh": "讀完這本書，許多一直想弄明白、卻始終模糊的概念，突然變得清晰了。以後遇到類似危機，我希望能做出更快、更準確的判斷。即使仍然做不到，也能比以前看得更清楚一些。這本書既完善了我的方法，也幫助我穩住心態，值得九分。"
+            }
+          ]
+        }
+      ],
+      "book_quotes": [
+        {
+          "original": "和典型情况一样，泡沫源于这一时期生产率与科技令人目眩的进步，同时人们以杠杆化方式押注，赌这些进步会继续。",
+          "translation": "As typically happens, the bubble grew from dazzling advances in productivity and technology. People used leverage to bet that those advances would continue.",
+          "source": {
+            "en": "Principles for Navigating Big Debt Crises · Leverage and the bubble",
+            "zh": "《債務危機：我的應對原則》 · 槓桿與泡沫"
+          }
+        },
+        {
+          "original": "“萧条”并不是严重“衰退”，两者的过程完全不同。“衰退”是实际GDP出现萎缩，随央行收紧货币政策（以应对通胀）而产生，随央行放宽货币政策而终结，可以通过调整利率进行妥善管控。“萧条”是金融去杠杆化导致的经济萎缩。",
+          "translation": "A depression is not a severe recession; the processes differ completely. A recession is a contraction in real GDP caused by central banks tightening monetary policy to counter inflation. It ends when central banks loosen monetary policy and can be managed by adjusting interest rates. A depression is an economic contraction caused by financial deleveraging.",
+          "source": {
+            "en": "Principles for Navigating Big Debt Crises · Recessions and depressions",
+            "zh": "《債務危機：我的應對原則》 · 衰退與蕭條"
+          }
+        },
+        {
+          "original": "决策者的反应速度和积极程度是决定萧条的严重程度和持续时长的最重要因素。",
+          "translation": "The speed and aggressiveness of policy makers’ responses are the most important determinants of a depression’s severity and duration.",
+          "source": {
+            "en": "Principles for Navigating Big Debt Crises · The speed of the policy response",
+            "zh": "《債務危機：我的應對原則》 · 政策反應的速度"
+          }
+        },
+        {
+          "original": "35%的反弹在长期走势中似乎无关紧要。但我可以保证，身处其中时这并不显小。在整个大萧条期间，政府公布如此重大的举措时，曾多次引发乐观浪潮和大幅反弹，而股市的整体跌幅则接近90%。",
+          "translation": "A 35% rally may look insignificant over the long run, but I assure you it feels substantial in the moment. Throughout the Great Depression, major government announcements repeatedly brought waves of optimism and sharp rallies. Yet the stock market’s overall decline approached 90%.",
+          "source": {
+            "en": "Principles for Navigating Big Debt Crises · Rallies during the Great Depression",
+            "zh": "《債務危機：我的應對原則》 · 大蕭條中的反彈"
+          }
+        },
+        {
+          "original": "借款时，你不仅是在向贷款人借钱，你实际上是在向未来的自己借钱。在未来的某个时候，你必须要降低消费水平，以偿还债务。这种先借款消费、后紧缩开支的模式与周期非常相似。对个人来说是这样，对一国经济而言也是如此。",
+          "translation": "When you borrow, you are not just borrowing from a lender; you are borrowing from your future self. At some point, you must cut consumption to repay the debt. This pattern of borrowing to spend, then tightening spending, closely resembles a cycle. It applies to individuals and national economies alike.",
+          "source": {
+            "en": "Principles for Navigating Big Debt Crises · Borrowing from your future self",
+            "zh": "《債務危機：我的應對原則》 · 向未來的自己借錢"
+          }
+        }
+      ],
+      "author": {
+        "en": "Ray Dalio",
+        "zh": "瑞・達利歐"
+      },
+      "rating": "9"
     }
   ],
   "ui": {
