@@ -1052,7 +1052,9 @@
         "thought-management",
         "thought-judgment",
         "thought-relief",
-        "thought-boundaries"
+        "thought-boundaries",
+        "thought-unimagined-possibilities",
+        "thought-execution-and-decisions"
       ]
     },
     {
@@ -4367,6 +4369,197 @@
             }
           ]
         }
+      ]
+    },
+    {
+      "id": "thought-execution-and-decisions",
+      "kicker": {
+        "zh": "思考 / FATE",
+        "en": "THOUGHTS / FATE"
+      },
+      "title": {
+        "zh": "如果執行不再是藉口，決策能帶來什麼突破？",
+        "en": "What can decisions achieve when execution stops being an excuse?"
+      },
+      "lede": {
+        "zh": "當 AI 持續減少落地的阻力，管理者更需要回頭檢查：自己的選擇，究竟能把事情帶到哪裡？",
+        "en": "As AI reduces the friction of execution, managers need to examine where their choices can actually lead."
+      },
+      "sections": [
+        {
+          "title": {
+            "zh": "把執行的摩擦暫時拿掉",
+            "en": "Imagine execution without friction"
+          },
+          "paragraphs": [
+            {
+              "zh": "最近用 AI 做了很多事，等待它回應和執行，逐漸成了我能直接感受到的瓶頸。這讓我想到一個想問管理者的問題。",
+              "en": "After using AI for many tasks, waiting for responses and execution became a noticeable bottleneck. It prompted a question for managers."
+            },
+            {
+              "zh": "假設公司現有的資金、人力和其他資源都不變，但執行本身沒有摩擦：指令說完，就能迅速落實。這時，公司能突破行業、超過對手、增加盈利嗎？",
+              "en": "Imagine the same money, people, and resources, with instructions implemented immediately. Could the company outperform competitors and become more profitable?"
+            },
+            {
+              "zh": "這個假設只拿掉執行中的等待和損耗。資金和人力仍然有限，不能靠增加資源來回答這個問題。",
+              "en": "This thought experiment removes delays and friction in execution. Money and people remain limited, so extra resources cannot answer the question."
+            }
+          ]
+        },
+        {
+          "title": {
+            "zh": "原來的解釋，還剩下多少",
+            "en": "Reconsider the familiar explanation"
+          },
+          "paragraphs": [
+            {
+              "zh": "事情沒做成時，管理者容易覺得：方向早就想到了，只是團隊執行不行，或者一直找不到好用的人。",
+              "en": "When work falls short, managers may believe the direction was right. They blame weak execution or difficulty finding capable people."
+            },
+            {
+              "zh": "如果執行障礙真的大幅減少，原來認為一定能成功的事，是否就能成功？把這個問題問到底，才能看見自己的判斷究竟承擔了多少。",
+              "en": "If execution barriers shrink, would those plans actually succeed? Following that question through reveals how much depends on managerial judgment."
+            }
+          ]
+        },
+        {
+          "title": {
+            "zh": "選擇的品質，會更難被遮住",
+            "en": "The quality of choices becomes more visible"
+          },
+          "paragraphs": [
+            {
+              "zh": "AI 持續壓縮執行需要的時間，也讓更多原本因為忙、因為人手不足而擱置的想法，有機會被真正做出來。",
+              "en": "AI keeps reducing execution time. Ideas previously delayed by workload or limited staffing become easier to put into practice."
+            },
+            {
+              "zh": "這會放大決策品質的重要性。當事情越來越容易落地，決定做什麼、先做什麼，以及為什麼值得做，就會更直接地影響結果。",
+              "en": "This makes decision quality more consequential. What we pursue, its priority, and its purpose have a more direct influence on results."
+            }
+          ]
+        },
+        {
+          "title": {
+            "zh": "把問題重新帶回自己",
+            "en": "Bring the question back to ourselves"
+          },
+          "paragraphs": [
+            {
+              "zh": "這是一個用來檢查選擇的假設。它讓我追問：如果我提出的想法都能迅速落實，結果會比現在好多少？突破究竟來自哪個選擇？",
+              "en": "This is a way to examine choices. If my ideas could be implemented quickly, how much would improve, and which choice would create that improvement?"
+            },
+            {
+              "zh": "當執行的障礙越來越小，結果卻仍然沒有改善，管理者就更需要回頭檢查自己的方向和取捨。這也是 AI 增強執行能力之後，人的責任。",
+              "en": "When execution barriers shrink without better results, managers need to revisit their direction and priorities. Stronger execution makes that responsibility harder to avoid."
+            }
+          ]
+        }
+      ],
+      "related_ids": [
+        "thought-management",
+        "thought-judgment",
+        "thought-unimagined-possibilities"
+      ]
+    },
+    {
+      "id": "thought-unimagined-possibilities",
+      "kicker": {
+        "zh": "思考 / FATE",
+        "en": "THOUGHTS / FATE"
+      },
+      "title": {
+        "zh": "想不到的可能性，也是使用 AI 的瓶頸。",
+        "en": "What we cannot imagine can limit how we use AI."
+      },
+      "lede": {
+        "zh": "AI 降低了實現想法的門檻。但如果連某種可能性都沒見過，就很難把它變成目標。",
+        "en": "AI makes ideas easier to realize. Possibilities we have never encountered can still remain outside our goals."
+      },
+      "sections": [
+        {
+          "title": {
+            "zh": "不知道自己不知道什麼",
+            "en": "Not knowing what we do not know"
+          },
+          "paragraphs": [
+            {
+              "zh": "同樣使用 AI，不同的人做出的事情，可能差很多。即使用得很頻繁，也未必知道那些把 AI 用得很深入的人，已經能做什麼。",
+              "en": "People using the same AI can accomplish very different things. Frequent use does not reveal everything experienced users can achieve."
+            },
+            {
+              "zh": "這讓我想到一個更早的瓶頸：我們常常不知道自己還不知道什麼。沒見過一種做法，甚至不會意識到，它可以成為自己的選項。",
+              "en": "I see an earlier bottleneck: we often do not know what we do not know. Unfamiliar approaches may never become options."
+            }
+          ]
+        },
+        {
+          "title": {
+            "zh": "目標還沒出現，就談不上描述清楚",
+            "en": "A goal must become imaginable first"
+          },
+          "paragraphs": [
+            {
+              "zh": "大多數時候，我們先告訴 AI 想做什麼，再讓它幫忙實現。但如果連目標都沒有想像到，自然也無法把它描述出來。",
+              "en": "Most of the time, we tell AI what we want and ask it to help. An unimagined goal is hard to describe."
+            },
+            {
+              "zh": "所以，問題不一定出在指令寫得不夠好。有時候，我們把眼前的任務說得很清楚，卻根本沒有想到，還有另一件更值得做的事。",
+              "en": "A clearer instruction may not solve this. We can describe one task precisely while overlooking something more worthwhile."
+            }
+          ]
+        },
+        {
+          "title": {
+            "zh": "先接觸，才會多一個選項",
+            "en": "Exposure creates another option"
+          },
+          "paragraphs": [
+            {
+              "zh": "我認為，第一步是承認自己有盲區，再有意識地學習、看別人的做法、接觸不同的工具與場景。這些輸入會改變我們能想到的事情。",
+              "en": "I think the first step is recognizing our blind spots. Learning and observing different approaches can expand what we imagine."
+            },
+            {
+              "zh": "多看一個具體案例，有時比反覆修改同一句指令更有用。原來不知道能做的事，一旦見過，就可能變成下一個可以嘗試的目標。",
+              "en": "One concrete example can sometimes help more than repeatedly rewriting an instruction. An unfamiliar possibility can become the next experiment."
+            }
+          ]
+        },
+        {
+          "title": {
+            "zh": "想得出，還要知道怎樣組織實現",
+            "en": "An idea also needs a way forward"
+          },
+          "paragraphs": [
+            {
+              "zh": "過去，有些人想得到，也大致知道怎麼做，卻被時間和精力擋住，很多想法一直沒有落地。AI 降低實現門檻後，這類能力更容易變成結果。",
+              "en": "Some people had ideas and understood how to pursue them, but lacked time or energy. AI can help turn that capability into results."
+            },
+            {
+              "zh": "這裡的想法，包含對問題、條件和實現方式的理解。只有一個模糊念頭，與能把事情組織起來，仍然有很大差別。",
+              "en": "An idea includes understanding the problem, its conditions, and a possible approach. A vague thought still differs from an organized effort."
+            }
+          ]
+        },
+        {
+          "title": {
+            "zh": "工具增強，也可能放大人的差距",
+            "en": "Stronger tools may amplify differences"
+          },
+          "paragraphs": [
+            {
+              "zh": "AI 讓更多事情做得成，也可能讓視野、判斷和組織能力的差異更明顯。能想到什麼、知道怎樣推動，會更直接地影響最後做成什麼。",
+              "en": "AI makes more things achievable. Differences in perspective, judgment, and organization may then have a greater influence on results."
+            },
+            {
+              "zh": "因此，我想持續問自己：還有哪些可能性，是因為我沒接觸過，所以從來沒有列入考慮？這個問題本身，也值得反覆帶回學習和實踐。",
+              "en": "I want to keep asking which possibilities I overlook because I have never encountered them. That question belongs in ongoing learning and practice."
+            }
+          ]
+        }
+      ],
+      "related_ids": [
+        "thought-judgment",
+        "thought-execution-and-decisions"
       ]
     }
   ],
