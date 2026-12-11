@@ -19,9 +19,9 @@
       },
       "sections": [],
       "case_ids": [
-        "case-knowledge-operations",
-        "case-daily-memory",
-        "case-continuity"
+        "case-continuity",
+        "case-hub",
+        "case-question-cards"
       ],
       "thought_ids": [
         "thought-growth",
@@ -96,6 +96,7 @@
       },
       "sections": [],
       "case_ids": [
+        "case-question-cards",
         "case-daily-memory",
         "case-reflection",
         "case-knowledge-operations",
@@ -1596,6 +1597,17 @@
       },
       "sections": [],
       "timeline": [
+        {
+          "date": "2026-12-11",
+          "title": {
+            "zh": "將真實提問整理為共用問題卡",
+            "en": "Built shared question cards from real questions"
+          },
+          "text": {
+            "zh": "從日常溝通、客服與工作資料整理共用答案，建立按來源新增與變更接續的流程，推進知識自動積累、全員複用。",
+            "en": "Built shared answers from conversations, support, and working materials, with incremental reviews to support automatic knowledge accumulation for everyone."
+          }
+        },
         {
           "date": "2026-11-30",
           "title": {
@@ -3897,10 +3909,10 @@
     },
     {
       "id": "case-daily-memory",
-      "case_number": 12,
+      "case_number": 13,
       "kicker": {
-        "zh": "案例 12 / 個人記憶",
-        "en": "CASE 12 / PERSONAL MEMORY"
+        "zh": "案例 13 / 個人記憶",
+        "en": "CASE 13 / PERSONAL MEMORY"
       },
       "title": {
         "zh": "把自己進一步結構化。",
@@ -4252,6 +4264,110 @@
         "zh": "瑞・達利歐"
       },
       "rating": "9"
+    },
+    {
+      "id": "case-question-cards",
+      "case_number": 12,
+      "kicker": {
+        "zh": "案例 12 / 團隊知識複用",
+        "en": "CASE 12 / REUSABLE TEAM KNOWLEDGE"
+      },
+      "title": {
+        "zh": "把反覆回答的問題，變成團隊共用的知識。",
+        "en": "Turn recurring questions into shared team knowledge."
+      },
+      "lede": {
+        "zh": "答案早已有了，同事卻還在反覆問。讓一次解答，成為全公司的共同知識。",
+        "en": "The answer already exists, yet colleagues keep asking. Make each answer useful across the company."
+      },
+      "image": "case12-en.png",
+      "images": {
+        "en": "case12-en.png",
+        "zh": "case12-zh.png"
+      },
+      "image_alt": {
+        "zh": "問題卡首頁節選：搜尋、分類與多張通用問題卡",
+        "en": "Question card homepage: search, topics, and multiple general questions"
+      },
+      "related_ids": [
+        "case-support",
+        "case-hub",
+        "case-standards"
+      ],
+      "sections": [
+        {
+          "title": {
+            "zh": "答案早就有了，為什麼還要一直問？",
+            "en": "The answer exists. Why do people keep asking?"
+          },
+          "paragraphs": [
+            {
+              "zh": "一個問題可能早在群聊、會議或客服往來中得到解答。但其他同事不知道，也不知道去哪裡找，於是再問一次、再請人解釋一次。",
+              "en": "A question may already have an answer in a chat, meeting, or support conversation. Other colleagues still ask because they cannot find it."
+            },
+            {
+              "zh": "我要解決的是這種反覆打斷人的溝通方式：讓分散在各處、已經說清楚的答案，變成公司每個人都能查到的共同知識。",
+              "en": "I want to reduce these repeated interruptions. Clear answers scattered across work should become shared knowledge everyone in the company can find."
+            }
+          ]
+        },
+        {
+          "title": {
+            "zh": "資料從日常工作來，不再多填一份",
+            "en": "Use everyday work without extra forms"
+          },
+          "paragraphs": [
+            {
+              "zh": "目前取材涵蓋客服工單、企業微信與 Telegram 溝通記錄、工作郵件、會議紀要，以及中台共享文件。這些資料提供大家真正問過的問題與已有解答。",
+              "en": "Sources include support tickets, enterprise chat and Telegram records, work emails, meeting minutes, and shared platform documents. They reveal real questions and existing answers."
+            },
+            {
+              "zh": "產品資料、需求文件、術語字典、官方幫助資料與業務事實表，用來核對答案與適用條件；客服日報和情情報告也提供需要整理的問題線索。",
+              "en": "Product materials, requirements, glossaries, official help articles, and business fact tables support verification. Support and intelligence reports provide further leads."
+            },
+            {
+              "zh": "同事沿用原來的工作與溝通方式，資料整理交給 AI。這套方法不要求每位同事再填表、另寫知識文章，或把同一個答案搬到另一個地方。",
+              "en": "Colleagues keep their existing working habits. AI handles knowledge organization without asking everyone to complete extra forms or copy answers elsewhere."
+            }
+          ]
+        },
+        {
+          "title": {
+            "zh": "有新增、有改動，就接著整理",
+            "en": "Update knowledge when sources change"
+          },
+          "paragraphs": [
+            {
+              "zh": "AI 比對各資料源的新增內容與版本變更，只處理新出現、已改變或尚未審過的材料。已核對且未變的資料直接沿用，避免每輪重讀全部內容。",
+              "en": "AI compares additions and changes across sources. It reviews new, changed, and previously unreviewed material, while reusing checks on unchanged sources."
+            },
+            {
+              "zh": "找到可複用的答案後，AI 先查同題、核對依據與適用條件，再新增問題卡或更新原卡。來源、更新日期與變更記錄一起保留。",
+              "en": "AI checks existing questions, evidence, and conditions before creating or updating a card. Sources, update dates, and change records stay attached."
+            },
+            {
+              "zh": "我的目標是把這條流程持續自動化：任何已接入的渠道，只要形成了一類問題的標準答案，就由 AI 核對並納入共同入口，供全體人員使用。",
+              "en": "My goal is continuous automation across connected channels. When a standard answer emerges, AI verifies it and adds it for everyone to use."
+            }
+          ]
+        },
+        {
+          "title": {
+            "zh": "人負責把事情說清楚，AI 讓答案被更多人使用",
+            "en": "People clarify answers. AI makes them reusable"
+          },
+          "paragraphs": [
+            {
+              "zh": "人的主要工作仍是處理業務、釐清問題與作出判斷。我定義知識整理的品質、適用條件與共享範圍；AI 承擔發現、查重、核對、整理與更新。",
+              "en": "People focus on business, clarification, and judgment. I define quality and sharing rules; AI finds, verifies, organizes, and updates reusable answers."
+            },
+            {
+              "zh": "共用問題卡已能搜尋、查看來源和保留更新記錄。我要持續推進的是：答案在日常工作中產生，知識自動積累，全公司的同事都能受益。",
+              "en": "Shared cards already support search, sources, and update records. The next goal is automatic accumulation from everyday work, benefiting everyone in the company."
+            }
+          ]
+        }
+      ]
     }
   ],
   "ui": {
