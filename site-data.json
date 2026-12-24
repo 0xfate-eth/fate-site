@@ -2077,6 +2077,7 @@
       },
       "sections": [],
       "book_ids": [
+        "book-third-reich",
         "book-big-debt-crises",
         "book-balaji",
         "book-changing-world-order",
@@ -4565,6 +4566,127 @@
         "thought-judgment",
         "thought-execution-and-decisions"
       ]
+    },
+    {
+      "id": "book-third-reich",
+      "kicker": {
+        "en": "READING / BOOK NOTES",
+        "zh": "READING / 讀書筆記"
+      },
+      "title": {
+        "en": "The Third Reich: A History of Nazi Germany",
+        "zh": "《第三帝國：一部納粹德國史》"
+      },
+      "lede": {
+        "en": "Thomas Childers · My rating: 8 / 10",
+        "zh": "托馬斯・希爾德斯 · 我的評分：8 / 10"
+      },
+      "cover": "third-reich-cover.jpg",
+      "book_intro": {
+        "en": "How did a fringe party come to rule Germany? Reading Childers made me wonder how much of that story would play out the same way a second time.",
+        "zh": "一個邊緣政黨，怎麼一步步掌握了德國的政權？讀這本書時，我一直在想，如果重來一次，德國還會走上同一條路嗎？"
+      },
+      "sections": [
+        {
+          "title": {
+            "en": "About the book",
+            "zh": "關於這本書"
+          },
+          "paragraphs": [
+            {
+              "en": "Thomas Childers traces the rise of the Nazi Party in the turmoil after World War I. He follows the voters who backed it and the conservative politicians who helped make Hitler chancellor.",
+              "zh": "希爾德斯從一戰後德國的動盪寫起，追溯納粹黨如何贏得選民支持，以及保守派政客出於什麼盤算，把希特勒推上總理之位。"
+            },
+            {
+              "en": "He then shows how the Nazis dismantled democracy and took Germany to war. He traces how the persecution of European Jews escalated into genocide.",
+              "zh": "接著，書中講述納粹如何摧毀民主制度、發動戰爭，以及對歐洲猶太人的迫害如何一步步演變成種族滅絕。"
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Why it matters to me",
+            "zh": "我的評價與想法"
+          },
+          "paragraphs": [
+            {
+              "en": "I’ve been interested in military history and World War II since I was a kid. I read a lot and watched films like Dunkirk, Valkyrie, Schindler’s List and Life Is Beautiful. I seemed to know a lot, yet most of it barely scratched the surface.",
+              "zh": "我從小就對軍事和二戰感興趣，看過不少相關的書，也看過很多電影，比如《敦刻爾克》《瓦爾基里》《辛德勒的名單》《美麗人生》。知道的似乎不少，卻大多浮於表面。"
+            },
+            {
+              "en": "Childers starts with Hitler’s early years and takes the story all the way to the fall of the Third Reich. He makes decades of events and a huge cast of characters easy to follow. Reading it felt effortless. Things I’d picked up in bits and pieces finally fell into place.",
+              "zh": "這本書從希特勒的早年經歷講起，一路講到第三帝國覆滅。幾十年間那麼多人物和事件，作者把來龍去脈講得很清楚，讀起來一點都不累。過去零零散散知道的那些事，終於串了起來，讓我有種豁然開朗的感覺。"
+            },
+            {
+              "en": "If Germany could live through those years again, would it take the same path? I lean toward thinking much of it was inevitable. Amid the Great Depression and political deadlock, many Germans cast their votes for the Nazis. Even after the Nazis became the largest party in parliament, Hitler’s chances of becoming chancellor were uncertain. Papen and others thought they could control him. A political compromise put him in office. I’ve seen versions of this play out in countries and companies alike. Sometimes the very thing that makes someone acceptable to all sides is how harmless they seem. Once that person takes charge, everyone discovers just how wrong their expectations were.",
+              "zh": "我最想知道的是，如果重來一次，德國還會走上這條路嗎？我傾向於認為，必然的成分更大。大蕭條和政治僵局下，許多德國人親手把票投給了納粹。但即使納粹已經成為國會第一大黨，希特勒能否當上總理，仍有很大變數。最後，巴本等人以為能控制他，在各方的政治妥協中把他推上了台。大到國家，小到公司，這一幕似曾相識。有些人恰恰因為看起來無害，各方才肯讓他掌權。等他掌了權，大家才發現，事情跟當初想的很不一樣。"
+            },
+            {
+              "en": "I began to understand why Hitler initially won more genuine support after taking office. As the economy recovered and unemployment fell, people who found work again had reason to feel hopeful.",
+              "zh": "我也開始理解，為什麼納粹掌權後，希特勒一度贏得了更多人的真心擁護。經濟復蘇，失業減少，對重新找到工作的人來說，日子確實有了盼頭。"
+            },
+            {
+              "en": "How did people go from stripping Jews of their rights and expelling them to systematically murdering them? I still struggle to imagine it. The ending is rarely written on day one. Those atrocities unfolded step by step. Could similar leaders and parties come to power today and take the world down that road again?",
+              "zh": "從剝奪權利、強行驅逐，到對猶太人實施有組織的大屠殺，人怎麼能走到這樣的極端？我至今仍難以想象。歷史的結局很少在第一天就寫好。正因為這些暴行是一步步變成現實的，我才更想知道，今天，類似的人和政黨會不會再度掌權，把世界帶到那一步？"
+            },
+            {
+              "en": "Childers tells this part of German history primarily through politics, and he answered many of my questions. To really understand those years, I need both political and economic history. Many political changes reflect underlying economic problems. Those economic forces may well be decisive.",
+              "zh": "這本書主要從政治角度講述了這段德國歷史，解答了我的許多疑問。要真正讀懂這段歷史，政治史和經濟史缺一不可。許多政治上的變化，其實是經濟問題的反映。真正起決定性作用的，可能恰恰是背後的經濟因素。"
+            },
+            {
+              "en": "The more history I read, the more it feels like putting together a puzzle. I piece together the histories of Germany, the rest of Europe and the Arab world. Gradually I see how they connect. Each step can seem so simple on its own, yet together they become so complex. The Third Reich is central to understanding Germany and World War II. It also shaped today’s Europe and the global economy.",
+              "zh": "歷史讀得越多，越像在拼圖。德國、歐洲其他國家和阿拉伯世界的歷史，一塊塊拼起來，我才慢慢看清它們之間的聯繫。單看每一步，道理似乎都很簡單，合在一起卻又那麼複雜。想了解德國和二戰，理解今天的歐洲和世界經濟格局，都繞不開第三帝國這段歷史。"
+            }
+          ]
+        }
+      ],
+      "book_quotes": [
+        {
+          "original": "纳粹党利用议会政治，不是为了拯救德国的民主，而是为了摧毁它。",
+          "translation": "The Nazi Party used parliamentary politics to destroy German democracy, not to save it.",
+          "source": {
+            "en": "The Third Reich · Parliamentary politics",
+            "zh": "《第三帝國》 · 議會政治"
+          }
+        },
+        {
+          "original": "宣传攻势限制在『几个点上，一而，再而三地重复』。",
+          "translation": "The propaganda campaign was confined to “a few points, repeated over and over again.”",
+          "source": {
+            "en": "The Third Reich · Propaganda",
+            "zh": "《第三帝國》 · 宣傳與動員"
+          }
+        },
+        {
+          "original": "他们事实上已经建立了一种基于战争与扩张的经济。",
+          "translation": "They had in fact built an economy based on war and expansion.",
+          "source": {
+            "en": "The Third Reich · The economics of expansion",
+            "zh": "《第三帝國》 · 戰時經濟"
+          }
+        },
+        {
+          "original": "他们的动机和志向各不相同，却有着同一个高于一切、让他们万劫不复的错觉：他们全都相信阿道夫·希特勒和民族社会主义德国工人党可以被\"收服\"，并为他们的政治目标所用。",
+          "translation": "Their motives and ambitions differed, yet they shared one overriding, fatal illusion. They all believed they could “tame” Adolf Hitler and the National Socialist German Workers’ Party for their own political ends.",
+          "source": {
+            "en": "The Third Reich · Papen and his allies, Chapter 6",
+            "zh": "《第三帝國》 · 巴本等人的誤判，第六章，第 186 頁"
+          }
+        },
+        {
+          "original": "德国人发现，他们对自己这个罪恶政权的畏惧，不亚于对突进的敌人的恐惧。",
+          "translation": "Germans found they feared their own criminal regime as much as they feared the advancing enemy.",
+          "source": {
+            "en": "The Third Reich · The fall of the Third Reich",
+            "zh": "《第三帝國》 · 第三帝國的末日"
+          }
+        }
+      ],
+      "author": {
+        "en": "Thomas Childers",
+        "zh": "托馬斯・希爾德斯"
+      },
+      "rating": 8
     }
   ],
   "ui": {
