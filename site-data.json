@@ -1428,12 +1428,12 @@
         "zh": "思考 / FATE"
       },
       "title": {
-        "en": "Knowing what matters becomes more valuable.",
-        "zh": "更稀缺的，是知道該做什麼。"
+        "zh": "更稀缺的，是知道該做什麼，以及該放棄什麼。",
+        "en": "The scarcer skill is knowing what to pursue and what to give up."
       },
       "lede": {
-        "en": "Execution support increases the importance of choosing a worthwhile question.",
-        "zh": "執行能力被放大之後，選對問題變得更重要。"
+        "zh": "執行能力被放大之後，選對問題變得更重要。選擇了方向，也就意味著要放棄許多值得做的事。",
+        "en": "As our capacity to execute grows, choosing the right problem matters more. Committing to it means letting go of other worthwhile work."
       },
       "sections": [
         {
@@ -1445,6 +1445,10 @@
             {
               "en": "Faster production does not tell us which question deserves attention. Judgment decides what evidence is needed and what can wait.",
               "zh": "更快產出，不會自動告訴我們哪個問題值得關注。判斷決定需要什麼證據、哪些事情可以等待。"
+            },
+            {
+              "zh": "做產品時，一百個功能擺在面前，逐個看，可能每個都有人要，也都做得出來。但團隊的時間和精力有限。要把現階段最重要的事做好，我就得放棄其中的絕大部分。",
+              "en": "I could list a hundred features that customers want and that we can build. Our team still has limited time and attention. To do our most important work well, I have to set most of those features aside for now."
             }
           ]
         },
@@ -1473,6 +1477,10 @@
             {
               "en": "Learn to state the problem, identify missing evidence, and explain why the answer would change an action.",
               "zh": "練習說清問題、辨認缺失證據，以及解釋答案會如何改變行動。"
+            },
+            {
+              "zh": "所以，除了問「這件事值不值得做」，我還會問「為了現在做它，我願意先放下哪件事？」",
+              "en": "Alongside “Is this worth doing?” I ask, “What am I willing to set aside to do it now?”"
             }
           ]
         }
@@ -1950,6 +1958,28 @@
           "text": {
             "en": "Established a subject structure, entry points, and initial maintenance principles.",
             "zh": "建立主題結構、閱讀入口與最初的維護原則。"
+          }
+        },
+        {
+          "date": "2026-12-10",
+          "title": {
+            "zh": "讓日常對話補足團隊的工作脈絡",
+            "en": "Bringing everyday conversations into the team’s shared context"
+          },
+          "text": {
+            "zh": "許多進展、問題和風險，只在日常交流中提過，會議紀要裡找不到。我的工作錄音每天提煉後，摘要會自動上傳到 AI 中台。中台據此更新相關工作記錄，讓平時聊到的事也能持續跟進。",
+            "en": "Progress, problems and risks often come up in conversation without ever reaching the meeting minutes. Daily summaries of my recorded work conversations go directly to our AI hub. It automatically updates the relevant tasks so the team can follow up on what came up between meetings."
+          }
+        },
+        {
+          "date": "2026-12-25",
+          "title": {
+            "zh": "開始主動減少不必要的大模型調用",
+            "en": "Cutting unnecessary calls to AI models"
+          },
+          "text": {
+            "zh": "交給 AI 的工作越多，重複調用大模型的成本就越高。我把規則明確的工作交給程式，讓大模型專注於需要理解和判斷的部分。",
+            "en": "As I gave AI more work, the cost of repeated model calls added up. I moved predictable tasks into software and reserved models for work that requires interpretation and judgment."
           }
         }
       ]
